@@ -1,0 +1,144 @@
+
+/* ==============================
+   EWMS THEME VARIABLES
+============================== */
+
+/* Dark Theme - Default */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --app-bg: #0b1120;
+  --sidebar-bg: #111a2b;
+  --card-bg: #151f32;
+  --input-bg: #0b1425;
+
+  --border-color: #29374d;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent-color: #958aff;
+
+  --hover-bg: #202c42;
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --app-bg: #f1f5f9;
+  --sidebar-bg: #ffffff;
+  --card-bg: #ffffff;
+  --input-bg: #f8fafc;
+
+  --border-color: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --accent-color: #6559bd;
+
+  --hover-bg: #f1f5f9;
+}
+
+/* Global Base Styles */
+body {
+  margin: 0;
+  background: var(--app-bg);
+  color: var(--text-primary);
+}
+
+/* Sidebar Logo */
+.sidebar-logo {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+}
+
+.sidebar-logo svg {
+  width: 28px;
+  height: 28px;
+}
+
+.sidebar-brand h2 {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+
+
+/* ==============================
+   LIGHT THEME - APPLICATION
+============================== */
+
+[data-theme="light"] body {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Main application */
+[data-theme="light"] .dashboard-layout {
+  background: #f1f5f9 !important;
+}
+
+/* Sidebar */
+[data-theme="light"] .sidebar {
+  background: #ffffff !important;
+  border-right: 1px solid #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .sidebar-brand h2,
+[data-theme="light"] .sidebar-menu span {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .sidebar-brand p,
+[data-theme="light"] .menu-heading,
+[data-theme="light"] .sidebar-bottom p,
+[data-theme="light"] .sidebar-bottom span {
+  color: #64748b !important;
+}
+
+[data-theme="light"] .menu-item {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .menu-item:hover,
+[data-theme="light"] .menu-item.active {
+  background: #ede9fe !important;
+  color: #6559bd !important;
+}
+
+/* Main content */
+[data-theme="light"] .main-content {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Topbar */
+[data-theme="light"] .topbar {
+  background: #ffffff !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Dashboard cards and panels */
+[data-theme="light"] .stat-card,
+[data-theme="light"] .dashboard-panel {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .dashboard-page h1,
+[data-theme="light"] .dashboard-page h2,
+[data-theme="light"] .dashboard-page h3,
+[data-theme="light"] .dashboard-panel h3 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .dashboard-page p {
+  color: #64748b !important;
+}

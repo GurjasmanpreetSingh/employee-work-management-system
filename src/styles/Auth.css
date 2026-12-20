@@ -1,0 +1,246 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #0b1120;
+  color: #f8fafc;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background:
+    radial-gradient(circle at top left, #25265c 0%, transparent 40%),
+    radial-gradient(circle at bottom right, #192e4b 0%, transparent 40%),
+    #0b1120;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 38px;
+  background: #151e30;
+  border: 1px solid #28354b;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #8b85ff;
+  margin-bottom: 35px;
+}
+
+.brand h2 {
+  color: white;
+  font-size: 24px;
+}
+
+.auth-card h1 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-card label {
+  color: #dbe3ef;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #0e1728;
+  border: 1px solid #344258;
+  border-radius: 9px;
+  padding: 0 13px;
+  color: #8493aa;
+}
+
+.input-box:focus-within {
+  border-color: #8178ff;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 14px 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 14px;
+}
+
+.input-box input::placeholder {
+  color: #68778e;
+}
+
+.auth-button {
+  margin-top: 14px;
+  padding: 14px;
+  background: #7065ed;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-button:hover {
+  background: #5e53d7;
+  transform: translateY(-1px);
+}
+
+.auth-footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+.auth-footer a {
+  color: #928aff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: #fb7185;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .auth-card h1 {
+    font-size: 23px;
+  }
+}
+
+
+
+/* =====================================
+   EWMS - AUTH LIGHT THEME
+===================================== */
+
+/* Body */
+[data-theme="light"] body {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Login and Signup background */
+[data-theme="light"] .auth-page {
+  background:
+    radial-gradient(circle at top left, #e0e7ff 0%, transparent 40%),
+    radial-gradient(circle at bottom right, #dbeafe 0%, transparent 40%),
+    #f1f5f9 !important;
+}
+
+/* Auth card */
+[data-theme="light"] .auth-card {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Branding */
+[data-theme="light"] .brand h2 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .brand {
+  color: #6559bd !important;
+}
+
+/* Headings */
+[data-theme="light"] .auth-card h1 {
+  color: #0f172a !important;
+}
+
+/* Subtitle */
+[data-theme="light"] .subtitle {
+  color: #64748b !important;
+}
+
+/* Labels */
+[data-theme="light"] .auth-card label {
+  color: #334155 !important;
+}
+
+/* Input fields */
+[data-theme="light"] .input-box {
+  background: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+  color: #64748b !important;
+}
+
+[data-theme="light"] .input-box:focus-within {
+  border-color: #6559bd !important;
+}
+
+[data-theme="light"] .input-box input {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .input-box input::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Auth button */
+[data-theme="light"] .auth-button {
+  background: #6559bd !important;
+  color: #ffffff !important;
+}
+
+[data-theme="light"] .auth-button:hover {
+  background: #5145a8 !important;
+}
+
+/* Footer */
+[data-theme="light"] .auth-footer {
+  color: #64748b !important;
+}
+
+[data-theme="light"] .auth-footer a {
+  color: #6559bd !important;
+}
+
+/* Error messages */
+[data-theme="light"] .error {
+  color: #dc2626 !important;
+}

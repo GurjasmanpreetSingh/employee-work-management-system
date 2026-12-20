@@ -1,0 +1,337 @@
+
+.settings-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #0b1120;
+  color: #e2e8f0;
+}
+
+.settings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.settings-header h1 {
+  font-size: 28px;
+  color: #f8fafc;
+  margin-bottom: 8px;
+}
+
+.settings-header p {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.settings-back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid #29374d;
+  border-radius: 8px;
+  background: #151f32;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.settings-back-button:hover {
+  background: #253147;
+  border-color: #958aff;
+}
+
+.settings-section {
+  padding: 25px;
+  margin-bottom: 22px;
+  background: #151f32;
+  border: 1px solid #29374d;
+  border-radius: 12px;
+}
+
+.settings-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 24px;
+  color: #a99eff;
+}
+
+.settings-section-heading h2 {
+  color: #f8fafc;
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.settings-section-heading p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 650px;
+}
+
+.settings-form label {
+  color: #cbd5e1;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.settings-form input,
+.settings-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #29374d;
+  border-radius: 8px;
+  outline: none;
+  background: #0b1120;
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.settings-form input:focus,
+.settings-form textarea:focus {
+  border-color: #958aff;
+}
+
+.settings-form input::placeholder {
+  color: #64748b;
+}
+
+.settings-info {
+  padding: 15px;
+  border: 1px solid #29374d;
+  border-radius: 8px;
+  background: #0b1120;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.settings-save-area {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+.settings-save-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #6559bd;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.settings-save-button:hover {
+  background: #7c70d8;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+  .settings-page {
+    padding: 18px;
+  }
+
+  .settings-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .settings-header h1 {
+    font-size: 24px;
+  }
+
+  .settings-section {
+    padding: 18px;
+  }
+
+  .settings-save-area {
+    justify-content: stretch;
+  }
+
+  .settings-save-button {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+
+.settings-message {
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  background: rgba(149, 138, 255, 0.12);
+  border: 1px solid #958aff;
+  border-radius: 8px;
+  color: #c4baff;
+  font-size: 14px;
+  font-weight: 500;
+  animation: settingsMessageIn 0.25s ease;
+}
+
+@keyframes settingsMessageIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =====================================
+   EWMS - SETTINGS LIGHT THEME
+===================================== */
+
+/* Main page */
+[data-theme="light"] .settings-page {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Header */
+[data-theme="light"] .settings-header h1 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .settings-header p {
+  color: #64748b !important;
+}
+
+/* Back button */
+[data-theme="light"] .settings-back-button {
+  background: #ffffff !important;
+  color: #334155 !important;
+  border-color: #e2e8f0 !important;
+}
+
+[data-theme="light"] .settings-back-button:hover {
+  background: #6559bd !important;
+  color: #ffffff !important;
+  border-color: #6559bd !important;
+}
+
+/* Settings sections */
+[data-theme="light"] .settings-section {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Section headings */
+[data-theme="light"] .settings-section-heading {
+  color: #6559bd !important;
+}
+
+[data-theme="light"] .settings-section-heading h2,
+[data-theme="light"] .settings-section-heading h3 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .settings-section-heading p {
+  color: #64748b !important;
+}
+
+/* Form */
+[data-theme="light"] .settings-form label {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .settings-form input,
+[data-theme="light"] .settings-form textarea {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+[data-theme="light"] .settings-form input:focus,
+[data-theme="light"] .settings-form textarea:focus {
+  border-color: #6559bd !important;
+}
+
+[data-theme="light"] .settings-form input::placeholder,
+[data-theme="light"] .settings-form textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Information panels */
+[data-theme="light"] .settings-info {
+  background: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+  color: #64748b !important;
+}
+
+[data-theme="light"] .settings-info h4 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .settings-info p {
+  color: #64748b !important;
+}
+
+/* Save buttons */
+[data-theme="light"] .settings-save-button {
+  background: #6559bd !important;
+  color: #ffffff !important;
+}
+
+[data-theme="light"] .settings-save-button:hover {
+  background: #5145a8 !important;
+}
+
+/* Success message */
+[data-theme="light"] .settings-message {
+  background: #ede9fe !important;
+  border-color: #c4b5fd !important;
+  color: #5145a8 !important;
+}
+
+
+
+/* =====================================
+   APPEARANCE SECTION ALIGNMENT
+===================================== */
+
+.settings-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.settings-info > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-info .settings-save-button {
+  flex-shrink: 0;
+  white-space: nowrap;
+  margin: 0;
+}
+
+@media (max-width: 550px) {
+  .settings-info {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .settings-info .settings-save-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
